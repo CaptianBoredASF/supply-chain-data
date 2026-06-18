@@ -2,6 +2,20 @@
 
 Granular, synchronized sample data for **operational** and **executive** supply chain dashboards.
 
+## GitHub
+
+**Repo:** https://github.com/CaptianBoredASF/supply-chain-data.git  
+**Size:** ~612 MB total — all `*.csv` files use **Git LFS** (two files are ~283 MB each; GitHub rejects files &gt;100 MB without LFS).
+
+```powershell
+git clone https://github.com/CaptianBoredASF/supply-chain-data.git
+cd supply-chain-data
+git lfs pull
+```
+
+Regenerate locally: `python scripts/generate_supply_chain_data.py`
+
+---
 ## What's in the pack
 
 | File | Grain | Rows (approx.) | Use |
