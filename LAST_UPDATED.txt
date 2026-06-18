@@ -1,0 +1,7 @@
+Generated: 2026-06-16 11:10:13 PM
+Folder: C:\Users\CaptianBoredASF\OneDrive\Desktop\Cursor\tableau-data-v2
+Script: generate_supply_chain_data.py
+SKUs: 400 | DCs: 10 | Weeks: 157
+Weekly rows: 628,000 | Executive rows: 900
+Network KPI weeks: 157 | Scorecard metrics: 27
+Features: 2023 COVID shock, 2024 recovery, 2025 normal spreads (5%+)

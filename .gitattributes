@@ -1,0 +1,2 @@
+# GitHub blocks files >100MB; CSVs are tracked with Git LFS (~600MB total pack).
+*.csv filter=lfs diff=lfs merge=lfs -text
